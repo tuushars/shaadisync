@@ -1,0 +1,25 @@
+{
+  "initial": {
+    "seated": 400,
+    "moved": 0,
+    "cold_seniors": 0,
+    "family_splits": 6,
+    "capacity": 416,
+    "hard_violations": 0,
+    "warm_seniors": 37,
+    "accessible_guests": 14
+  },
+  "late_rsvp": {
+    "seated": 404,
+    "moved": 0,
+    "cold_seniors": 2,
+    "family_splits": 6,
+    "capacity": 416,
+    "hard_violations": 0,
+    "warm_seniors": 37,
+    "accessible_guests": 15
+  },
+  "initial_local_ms": 155,
+  "late_local_ms": 158,
+  "preserved": 400
+}

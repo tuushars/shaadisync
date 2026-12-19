@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.aws-sam/
+node_modules/
+.env
+.env.*
+.DS_Store
+dist/
